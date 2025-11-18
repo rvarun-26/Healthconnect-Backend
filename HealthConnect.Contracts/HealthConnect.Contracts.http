@@ -1,0 +1,6 @@
+@HealthConnect.Contracts_HostAddress = http://localhost:5240
+
+GET {{HealthConnect.Contracts_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

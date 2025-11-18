@@ -1,0 +1,6 @@
+@SpecializationService_HostAddress = http://localhost:5128
+
+GET {{SpecializationService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,4 @@
+C:\Users\2441162\source\repos\AuthenticateService\HealthConnect.Contracts\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\2441162\source\repos\AuthenticateService\HealthConnect.Contracts\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\2441162\source\repos\AuthenticateService\HealthConnect.Contracts\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\2441162\source\repos\AuthenticateService\HealthConnect.Contracts\obj\Debug\net8.0\staticwebassets.build.json

@@ -1,0 +1,28 @@
+# Ignore Visual Studio files
+.vs/
+*.user
+*.suo
+*.sln.docstates
+
+# Ignore build outputs
+bin/
+obj/
+out/
+
+# Ignore packages
+*.nupkg
+*.snupkg
+packages/
+
+# Ignore logs and temp files
+*.log
+*.tmp
+
+# Ignore zip and other archives
+*.zip
+*.tar.gz
+*.rar
+
+# Ignore secrets
+appsettings.Development.json
+appsettings.Local.json

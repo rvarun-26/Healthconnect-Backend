@@ -1,0 +1,92 @@
+[
+  {
+    "ContainingType": "DoctorDashboardService.Controllers.DoctorDashboardController",
+    "Method": "GetDoctorAppointments",
+    "RelativePath": "api/DoctorDashboard/appointments",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "doctorId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DoctorDashboardService.Controllers.DoctorDashboardController",
+    "Method": "CancelAppointment",
+    "RelativePath": "api/DoctorDashboard/cancel/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DoctorDashboardService.Controllers.DoctorDashboardController",
+    "Method": "AddConsultationNotes",
+    "RelativePath": "api/DoctorDashboard/consult/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "DoctorDashboardService.Models.ConsultationDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DoctorDashboardService.Controllers.DoctorDashboardController",
+    "Method": "RescheduleAppointment",
+    "RelativePath": "api/DoctorDashboard/reschedule/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "DoctorDashboardService.Models.RescheduleDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DoctorDashboardService.Controllers.DoctorDashboardController",
+    "Method": "SyncAppointment",
+    "RelativePath": "api/DoctorDashboard/sync",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "appt",
+        "Type": "DoctorDashboardService.Models.DoctorDashboard",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

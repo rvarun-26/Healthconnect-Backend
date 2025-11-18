@@ -1,0 +1,31 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "PatientDashboardService\\PatientDashboardService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "HealthCare\\AuthenticationService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "SpecializationService\\SpecializationService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "AppointmentsService\\AppointmentsService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "DoctorDashboardService\\DoctorDashboardService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "AppoinmentService.Tests\\AppoinmentService.Tests.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
